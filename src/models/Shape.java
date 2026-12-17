@@ -10,6 +10,7 @@ public class Shape {
         for (int i = 0; i < points.size() - 1; i++) {
             perimeter += points.get(i).distance(points.get(i + 1));
         }
+        //
         perimeter += points.get(points.size() - 1).distance(points.get(0));
         return perimeter;
     }
